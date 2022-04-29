@@ -8,4 +8,4 @@
 > [주제 선정](https://github.com/2022OSST22/No3.wiki.git)
 
 ### 2. 협업
-> 역할 분담
+> [역할 분담](https://github.com/2022OSST22/No3.wiki.git)
