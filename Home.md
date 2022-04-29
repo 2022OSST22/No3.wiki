@@ -2,7 +2,7 @@
 
 ## 자신이 원하는 디저트를 추가하고 선택할 수 있는 디저트 자판기를 사용해보세요!
 
-### 0. home
+### 0. [home](https://github.com/2022OSST22/No3.wiki.git)
 
 ### 1. 주제
 > [주제 선정](https://github.com/2022OSST22/No3.wiki.git)
