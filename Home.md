@@ -5,7 +5,7 @@
 ### 0. [home](https://github.com/2022OSST22/No3/wiki)
 
 ### 1. 주제
-> [주제 선정](https://github.com/2022OSST22/No3.wiki.git)
+> [주제 선정](https://github.com/2022OSST22/No3/wiki/%EC%A3%BC%EC%A0%9C-%EC%84%A0%EC%A0%95)
 
 ### 2. 협업
 > [역할 분담](https://github.com/2022OSST22/No3/wiki/%EC%97%AD%ED%95%A0-%EB%B6%84%EB%8B%B4)
