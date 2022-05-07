@@ -8,7 +8,7 @@
 > [주제 선정](https://github.com/2022OSST22/No3.wiki.git)
 
 ### 2. 협업
-> [역할 분담](https://github.com/2022OSST22/No3.wiki.git)
+> [역할 분담](https://github.com/2022OSST22/No3/wiki/%EC%97%AD%ED%95%A0-%EB%B6%84%EB%8B%B4)
 
 ### 3. 함수
 [함수 구현 ](https://github.com/2022OSST22/No3/wiki/%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85)
