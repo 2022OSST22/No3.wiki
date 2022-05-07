@@ -9,3 +9,5 @@
 
 ### 2. 협업
 > [역할 분담](https://github.com/2022OSST22/No3.wiki.git)
+
+### 3. 함수
